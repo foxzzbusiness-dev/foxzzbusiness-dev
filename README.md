@@ -1,10 +1,8 @@
-
 <div align="center">
-  <div align="center">
   <img
-    src="https://raw.githubusercontent.com/foxzzbusiness-dev/foxzzbusiness-dev/main/banner.svg"
+    src="./looseerr-banner.png"
     width="100%"
-    alt="LOOSEERR Banner"
+    alt="LOOSEERR - Press Start to Rebuild"
   >
 </div>
 
